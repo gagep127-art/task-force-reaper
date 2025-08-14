@@ -225,14 +225,20 @@ const HomePage = () => {
             </Card>
           </div>
 
-          <Button 
-            size="lg" 
-            className="bg-red-600 hover:bg-red-700 text-white transition-all duration-300 transform hover:scale-105 hover:shadow-lg hover:shadow-red-500/25"
+          <a 
+            href="https://discord.gg/2MEWeYuZzW" 
+            target="_blank" 
+            rel="noopener noreferrer"
           >
-            <Radio className="mr-2 h-5 w-5" />
-            Apply Now
-            <ChevronRight className="ml-2 h-5 w-5" />
-          </Button>
+            <Button 
+              size="lg" 
+              className="bg-red-600 hover:bg-red-700 text-white transition-all duration-300 transform hover:scale-105 hover:shadow-lg hover:shadow-red-500/25"
+            >
+              <Radio className="mr-2 h-5 w-5" />
+              Apply Now
+              <ChevronRight className="ml-2 h-5 w-5" />
+            </Button>
+          </a>
         </div>
       </section>
 
