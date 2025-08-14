@@ -52,7 +52,7 @@ const HomePage = () => {
               <span className="text-xl font-bold text-white">TASK FORCE REAPER</span>
             </div>
             <div className="hidden md:flex space-x-8">
-              {['About', 'Operations', 'Roster', 'Recruitment'].map((item) => (
+              {['About', 'Recruitment'].map((item) => (
                 <a
                   key={item}
                   href={`#${item.toLowerCase()}`}
