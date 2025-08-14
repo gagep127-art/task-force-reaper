@@ -20,7 +20,7 @@ const HomePage = () => {
 
   useEffect(() => {
     const handleScroll = () => {
-      const sections = ['hero', 'about', 'recruitment'];
+      const sections = ['hero', 'about', 'action', 'recruitment'];
       const scrollPosition = window.scrollY + 100;
 
       sections.forEach(section => {
