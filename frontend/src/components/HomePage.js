@@ -298,7 +298,7 @@ const HomePage = () => {
       </section>
 
       {/* Action in the Field - Video Section */}
-      <section className="py-20 bg-gradient-to-b from-slate-900 to-gray-900">
+      <section id="action" className="py-20 bg-gradient-to-b from-slate-900 to-gray-900">
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold mb-6 text-white">Action in the Field</h2>
