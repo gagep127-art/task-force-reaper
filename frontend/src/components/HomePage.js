@@ -105,14 +105,112 @@ const HomePage = () => {
                 Join the Unit
               </Button>
             </a>
-            <Button 
-              variant="outline" 
-              size="lg"
-              className="border-gray-600 text-gray-300 hover:bg-gray-800 hover:text-white transition-all duration-300 transform hover:scale-105"
-            >
-              <Map className="mr-2 h-5 w-5" />
-              Learn More
-            </Button>
+            <Dialog>
+              <DialogTrigger asChild>
+                <Button 
+                  variant="outline" 
+                  size="lg"
+                  className="border-gray-600 text-gray-300 hover:bg-gray-800 hover:text-white transition-all duration-300 transform hover:scale-105"
+                >
+                  <Map className="mr-2 h-5 w-5" />
+                  Learn More
+                </Button>
+              </DialogTrigger>
+              <DialogContent className="max-w-4xl max-h-[80vh] overflow-y-auto bg-gray-900 border-gray-700">
+                <DialogHeader>
+                  <DialogTitle className="text-2xl font-bold text-white mb-4">Task Force Reaper Rules</DialogTitle>
+                </DialogHeader>
+                <div className="space-y-6 text-gray-300">
+                  
+                  {/* General Conduct */}
+                  <div>
+                    <h3 className="text-xl font-semibold text-red-400 mb-3">General Conduct</h3>
+                    <ul className="space-y-2 list-disc list-inside">
+                      <li><strong>Respect All Members</strong> – No harassment, hate speech, or discrimination.</li>
+                      <li><strong>Mic Required</strong> – Mics are mandatory for full comms in-game and on Discord.</li>
+                      <li><strong>Age Limit</strong> – Must be 16+ to join.</li>
+                      <li><strong>Keep It Clean</strong> – No explicit, offensive, or illegal content.</li>
+                    </ul>
+                  </div>
+
+                  {/* Milsim Behavior */}
+                  <div>
+                    <h3 className="text-xl font-semibold text-red-400 mb-3">Milsim Behavior</h3>
+                    <ul className="space-y-2 list-disc list-inside">
+                      <li><strong>Stay in Character</strong> – Remain immersed during ops unless technical issues arise.</li>
+                      <li><strong>Follow Command</strong> – Obey your chain of command during missions.</li>
+                      <li><strong>Work as a Team</strong> – Lone-wolfing is discouraged unless mission-specific.</li>
+                      <li><strong>No Toxicity</strong> – Keep it respectful; no arguing or negative behavior.</li>
+                    </ul>
+                  </div>
+
+                  {/* Gameplay */}
+                  <div>
+                    <h3 className="text-xl font-semibold text-red-400 mb-3">Gameplay</h3>
+                    <ul className="space-y-2 list-disc list-inside">
+                      <li><strong>No Cheating</strong> – Exploits, unauthorized mods, or hacks are banned.</li>
+                      <li><strong>Use Proper Loadouts</strong> – Stick to gear assigned for your role.</li>
+                      <li><strong>Stay on Comms</strong> – Use correct channels and follow radio discipline.</li>
+                      <li><strong>Engage Realistically</strong> – Follow ROE and mission guidelines.</li>
+                    </ul>
+                  </div>
+
+                  {/* Channels & Comms */}
+                  <div>
+                    <h3 className="text-xl font-semibold text-red-400 mb-3">Channels & Comms</h3>
+                    <ul className="space-y-2 list-disc list-inside">
+                      <li><strong>Use Correct Channels</strong> – Post in appropriate text/voice areas.</li>
+                      <li><strong>Voice Channel Etiquette</strong> – Mute if not contributing.</li>
+                    </ul>
+                  </div>
+
+                  {/* Attendance */}
+                  <div>
+                    <h3 className="text-xl font-semibold text-red-400 mb-3">Attendance</h3>
+                    <ul className="space-y-2 list-disc list-inside">
+                      <li><strong>Be On Time</strong> – RSVP and notify if you can't attend.</li>
+                      <li><strong>Be Ready</strong> – Game updated and mods installed before missions.</li>
+                    </ul>
+                  </div>
+
+                  {/* Discipline & Internal Affairs */}
+                  <div>
+                    <h3 className="text-xl font-semibold text-red-400 mb-3">Discipline & Internal Affairs</h3>
+                    <ul className="space-y-2 list-disc list-inside">
+                      <li><strong>Enforcement</strong> – Rule violations may result in warnings, temp bans, or permanent bans.</li>
+                      <li><strong>Leadership Decisions</strong> – Final during ops; bring issues up respectfully after.</li>
+                      <li><strong>@Internal Affairs</strong> – For confidential complaints or issues you can't take to command, contact Internal Affairs. All reports are kept private and reviewed fairly.</li>
+                    </ul>
+                  </div>
+
+                  {/* Server Rules & Structure */}
+                  <div>
+                    <h3 className="text-xl font-semibold text-red-400 mb-3">Server Rules & Structure</h3>
+                    
+                    <div className="mb-4">
+                      <h4 className="text-lg font-medium text-gray-200 mb-2">Game Master (GM)</h4>
+                      <ul className="space-y-2 list-disc list-inside ml-4">
+                        <li>GM has full authority during ops.</li>
+                        <li>GMs ensure everyone gets to use their MOS. If not applicable, run as ground.</li>
+                        <li>Large ops should be prepped with a WARNO and submitted through Chain of Command.</li>
+                      </ul>
+                    </div>
+                    
+                    <div>
+                      <h4 className="text-lg font-medium text-gray-200 mb-2">Players</h4>
+                      <ul className="space-y-2 list-disc list-inside ml-4">
+                        <li>Wear your assigned kit/uniform.</li>
+                        <li>Show respect at all times – before, during, and after ops.</li>
+                        <li><strong>Zero Tolerance for Team Killing</strong> – Accidents must be acknowledged; intentional TKs must be reported.</li>
+                        <li>Play your MOS. If none available, GM decides temporary roles.</li>
+                        <li>Do not argue with GMs during ops. Provide feedback after. Serious issues go up the chain.</li>
+                      </ul>
+                    </div>
+                  </div>
+
+                </div>
+              </DialogContent>
+            </Dialog>
           </div>
         </div>
 
