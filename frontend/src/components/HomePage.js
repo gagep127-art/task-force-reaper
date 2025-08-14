@@ -16,7 +16,7 @@ import {
   Radio,
   Map
 } from 'lucide-react';
-import { mockOperations, mockMembers, mockMissionStats, mockNews } from '../data/mock';
+import { mockMissionStats } from '../data/mock';
 
 const HomePage = () => {
   const [activeSection, setActiveSection] = useState('hero');
