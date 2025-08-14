@@ -302,10 +302,6 @@ const HomePage = () => {
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold mb-6 text-white">Action in the Field</h2>
-            <p className="text-xl text-gray-300 max-w-3xl mx-auto">
-              See Task Force Reaper in action during live tactical operations. 
-              Experience the intensity and precision of our elite milsim unit.
-            </p>
           </div>
 
           <div className="max-w-4xl mx-auto">
@@ -321,36 +317,12 @@ const HomePage = () => {
                     <source src="https://i.imgur.com/89K6n3s.mp4" type="video/mp4" />
                     Your browser does not support the video tag.
                   </video>
-                  
-                  {/* Video Overlay Info */}
-                  <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-6">
-                    <div className="flex items-center justify-between text-white">
-                      <div>
-                        <h3 className="text-lg font-semibold mb-2">Live Tactical Operation</h3>
-                        <p className="text-sm text-gray-300">Task Force Reaper executing precision maneuvers</p>
-                      </div>
-                      <div className="flex items-center space-x-4 text-sm text-gray-400">
-                        <div className="flex items-center">
-                          <Users className="h-4 w-4 mr-1" />
-                          Squad Tactics
-                        </div>
-                        <div className="flex items-center">
-                          <Target className="h-4 w-4 mr-1" />
-                          Live Action
-                        </div>
-                      </div>
-                    </div>
-                  </div>
                 </div>
               </CardContent>
             </Card>
 
-            {/* Additional Video Info */}
+            {/* Join Operations Button */}
             <div className="mt-8 text-center">
-              <p className="text-gray-400 mb-6">
-                This footage showcases our unit's tactical coordination, communication, and precision execution 
-                during live milsim operations. Join us to experience this level of immersive military simulation.
-              </p>
               <a 
                 href="https://discord.gg/2MEWeYuZzW" 
                 target="_blank" 
