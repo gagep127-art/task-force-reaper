@@ -65,11 +65,11 @@ const HomePage = () => {
 
       {/* Hero Section */}
       <section id="hero" className="relative h-screen flex items-center justify-center overflow-hidden">
-        {/* Background Image - Replace YOUR_IMAGE_URL_HERE with your actual image URL */}
+        {/* Background Image - Your Task Force Reaper Team Photo */}
         <div 
           className="absolute inset-0 bg-cover bg-center bg-no-repeat"
           style={{
-            backgroundImage: `url('https://images.unsplash.com/photo-1556909114-8b9b5c8a9fd9?w=1920&h=1080&fit=crop&crop=center')`,
+            backgroundImage: `url('https://i.imgur.com/qImuXJM.jpeg')`,
           }}
         ></div>
         
