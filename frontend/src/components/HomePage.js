@@ -91,13 +91,19 @@ const HomePage = () => {
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up-delay-2">
-            <Button 
-              size="lg" 
-              className="bg-red-600 hover:bg-red-700 text-white border-none transition-all duration-300 transform hover:scale-105 hover:shadow-lg hover:shadow-red-500/25"
+            <a 
+              href="https://discord.gg/2MEWeYuZzW" 
+              target="_blank" 
+              rel="noopener noreferrer"
             >
-              <Users className="mr-2 h-5 w-5" />
-              Join the Unit
-            </Button>
+              <Button 
+                size="lg" 
+                className="bg-red-600 hover:bg-red-700 text-white border-none transition-all duration-300 transform hover:scale-105 hover:shadow-lg hover:shadow-red-500/25"
+              >
+                <Users className="mr-2 h-5 w-5" />
+                Join the Unit
+              </Button>
+            </a>
             <Button 
               variant="outline" 
               size="lg"
