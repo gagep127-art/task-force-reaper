@@ -108,7 +108,7 @@ const HomePage = () => {
               className="border-gray-600 text-gray-300 hover:bg-gray-800 hover:text-white transition-all duration-300 transform hover:scale-105"
             >
               <Map className="mr-2 h-5 w-5" />
-              View Operations
+              Learn More
             </Button>
           </div>
         </div>
