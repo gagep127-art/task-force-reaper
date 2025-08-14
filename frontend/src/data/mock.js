@@ -77,10 +77,10 @@ export const mockMembers = [
 ];
 
 export const mockMissionStats = {
-  totalOperations: 47,
+  totalOperations: 3456,
   successRate: 94,
-  activeMembers: 28,
-  yearsActive: 3
+  activeMembers: 148,
+  yearsActive: 2
 };
 
 export const mockNews = [
