@@ -297,6 +297,79 @@ const HomePage = () => {
         </div>
       </section>
 
+      {/* Action in the Field - Video Section */}
+      <section className="py-20 bg-gradient-to-b from-slate-900 to-gray-900">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl md:text-5xl font-bold mb-6 text-white">Action in the Field</h2>
+            <p className="text-xl text-gray-300 max-w-3xl mx-auto">
+              See Task Force Reaper in action during live tactical operations. 
+              Experience the intensity and precision of our elite milsim unit.
+            </p>
+          </div>
+
+          <div className="max-w-4xl mx-auto">
+            <Card className="bg-gray-800/50 border-gray-700 overflow-hidden hover:bg-gray-800/70 transition-all duration-300 transform hover:scale-[1.02] hover:shadow-2xl">
+              <CardContent className="p-0">
+                <div className="relative">
+                  <video 
+                    className="w-full h-auto rounded-lg"
+                    controls
+                    poster="https://i.imgur.com/89K6n3s_d.webp?maxwidth=760&fidelity=grand"
+                    preload="metadata"
+                  >
+                    <source src="https://i.imgur.com/89K6n3s.mp4" type="video/mp4" />
+                    Your browser does not support the video tag.
+                  </video>
+                  
+                  {/* Video Overlay Info */}
+                  <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-6">
+                    <div className="flex items-center justify-between text-white">
+                      <div>
+                        <h3 className="text-lg font-semibold mb-2">Live Tactical Operation</h3>
+                        <p className="text-sm text-gray-300">Task Force Reaper executing precision maneuvers</p>
+                      </div>
+                      <div className="flex items-center space-x-4 text-sm text-gray-400">
+                        <div className="flex items-center">
+                          <Users className="h-4 w-4 mr-1" />
+                          Squad Tactics
+                        </div>
+                        <div className="flex items-center">
+                          <Target className="h-4 w-4 mr-1" />
+                          Live Action
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+
+            {/* Additional Video Info */}
+            <div className="mt-8 text-center">
+              <p className="text-gray-400 mb-6">
+                This footage showcases our unit's tactical coordination, communication, and precision execution 
+                during live milsim operations. Join us to experience this level of immersive military simulation.
+              </p>
+              <a 
+                href="https://discord.gg/2MEWeYuZzW" 
+                target="_blank" 
+                rel="noopener noreferrer"
+              >
+                <Button 
+                  size="lg" 
+                  className="bg-red-600 hover:bg-red-700 text-white transition-all duration-300 transform hover:scale-105 hover:shadow-lg hover:shadow-red-500/25"
+                >
+                  <Radio className="mr-2 h-5 w-5" />
+                  Join Our Operations
+                  <ChevronRight className="ml-2 h-5 w-5" />
+                </Button>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Recruitment Section */}
       <section id="recruitment" className="py-20 bg-slate-900">
         <div className="max-w-4xl mx-auto px-6 text-center">
